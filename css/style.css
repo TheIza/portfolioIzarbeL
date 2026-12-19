@@ -329,6 +329,24 @@ button:focus-visible {
   font-size: 13px;
 }
 
+.tarjeta-proyecto .descarga-apk {
+  margin-inline-start: 10px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--amarillo);
+  background: rgba(247, 226, 134, .1);
+}
+
+body.tema-claro .descarga-apk {
+  color: #705400;
+  background: rgba(247, 226, 134, .35);
+}
+
+.descarga-apk:is(:hover, :focus-visible) {
+  text-decoration: underline;
+}
+
+.tarjeta-proyecto [hidden],
 .tarjeta-proyecto.oculto {
   display: none;
 }

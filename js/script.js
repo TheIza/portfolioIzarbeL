@@ -8,12 +8,13 @@ function actualizarCantidad() {
   );
 
   cantidadProyectos.textContent = visibles.length;
+  document.querySelector('#plural-proyectos').hidden = visibles.length === 1;
 }
 
 function aplicarFiltro(filtro) {
   tarjetasProyecto.forEach((tarjeta) => {
     const coincide =
-      filtro === 'todos' || tarjeta.dataset.categoria === filtro;
+      filtro === 'todos' || tarjeta.dataset.categoria.split(' ').includes(filtro);
 
     tarjeta.classList.toggle('oculto', !coincide);
   });
